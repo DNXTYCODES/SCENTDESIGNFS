@@ -37,7 +37,7 @@ export const CFG = {
 };
 export const HERO = ["/img/sk.webp", "/img/no.webp"];
 /* export const HERO_BACKGROUND = "/img/bg.jpg"; */
-export const HERO_BACKGROUND = "bgg.jpg";
+export const HERO_BACKGROUND = "/bgg.jpg";
 export const FOUNDER_IMG = "/img/men.jpeg";
 export const TICKER = [
   "Welcome to Scent Design Nigeria, where fragrance is our passion",
