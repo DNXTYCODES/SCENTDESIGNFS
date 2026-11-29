@@ -5,7 +5,7 @@ import { FOUNDER_IMG, HERO_BACKGROUND } from "../config";
 const HOME_COLLECTIONS = [
   /* { name: "Candles", image: "/img/candleImage.webp" }, */
   /* { name: "Diffusers", image: "/img/DiffuserImage.webp" }, */
-  { name: "Diffusers", image: "/img/df.jpp" },
+  { name: "Diffusers", image: "/img/df.jpg" },
   { name: "Room spray", image: "/img/no.jpg" },
 ];
 
